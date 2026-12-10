@@ -1,0 +1,890 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body class="bg-slate-100 text-slate-800">
+
+    <header class="bg-slate-900 text-white p-6">
+        <nav class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <h1 class="text-2xl font-bold">
+                Tailwind<span class="text-cyan-400"> CSS</span>
+            </h1>
+
+            <div class="flex flex-wrap gap-5">
+                <a href="#inicio" class="hover:text-cyan-400">Inicio</a>
+                <a href="#fundamentos" class="hover:text-cyan-400">Fundamentos</a>
+                <a href="#distribucion" class="hover:text-cyan-400">Distribución</a>
+                <a href="#componentes" class="hover:text-cyan-400">Componentes</a>
+                <a href="#proyecto" class="hover:text-cyan-400">Proyecto final</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="inicio" class="bg-linear-to-r from-slate-900 to-cyan-700 text-white text-center py-20 px-6">
+
+        <span class="bg-white/20 px-4 py-2 rounded-full text-sm">
+            Práctica de laboratorio
+        </span>
+
+        <h2 class="text-4xl md:text-6xl font-bold mt-6 mb-4">
+            Desarrollo Web con Tailwind
+        </h2>
+
+        <p class="max-w-2xl mx-auto text-lg mb-8">
+            Aplicación de clases de utilidad para construir interfaces
+            modernas, organizadas y adaptables a diferentes dispositivos.
+        </p>
+
+        <a href="#fundamentos"
+           class="inline-block bg-cyan-400 text-slate-900 font-bold px-8 py-3 rounded-lg hover:bg-white transition">
+            Iniciar práctica
+        </a>
+
+    </section>
+
+    <main class="max-w-6xl mx-auto px-5 py-12">
+
+        <h2 id="fundamentos" class="titulo-grupo">
+            Fundamentos de Tailwind CSS
+        </h2>
+
+        <section class="ejercicio">
+
+            <h3>01. Configuración de Tailwind CSS</h3>
+
+            <p>Aplicación de clases mediante CDN.</p>
+
+            <div class="bg-cyan-100 text-cyan-800 p-5 rounded-lg font-bold">
+                Tailwind CSS configurado correctamente.
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>02. Colores y fondos</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-white text-center">
+
+                <div class="bg-blue-600 p-6 rounded-lg">Azul</div>
+                <div class="bg-red-600 p-6 rounded-lg">Rojo</div>
+                <div class="bg-green-600 p-6 rounded-lg">Verde</div>
+                <div class="bg-purple-600 p-6 rounded-lg">Morado</div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>03. Tipografías y textos</h3>
+
+            <div class="space-y-3">
+
+                <p class="text-xs">Texto pequeño</p>
+
+                <p class="text-base">Texto normal</p>
+
+                <p class="text-xl">Texto grande</p>
+
+                <p class="text-3xl font-bold">Texto en negrita</p>
+
+                <p class="italic text-blue-600">Texto en cursiva</p>
+
+                <p class="uppercase tracking-widest">Texto en mayúsculas</p>
+
+                <p class="underline text-cyan-700">Texto subrayado</p>
+
+                <p class="text-center">Texto centrado</p>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>04. Márgenes y espaciados</h3>
+
+            <div class="bg-slate-200 p-4 rounded-lg">
+
+                <div class="bg-cyan-600 text-white p-2 m-2 rounded">
+                    Padding 2 - Margin 2
+                </div>
+
+                <div class="bg-cyan-700 text-white p-4 m-4 rounded">
+                    Padding 4 - Margin 4
+                </div>
+
+                <div class="bg-cyan-800 text-white p-6 m-6 rounded">
+                    Padding 6 - Margin 6
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>05. Ancho y altura</h3>
+
+            <div class="space-y-4 text-white text-center">
+
+                <div class="w-1/4 h-12 bg-blue-400 flex items-center justify-center rounded">
+                    25%
+                </div>
+
+                <div class="w-1/2 h-14 bg-blue-500 flex items-center justify-center rounded">
+                    50%
+                </div>
+
+                <div class="w-3/4 h-16 bg-blue-600 flex items-center justify-center rounded">
+                    75%
+                </div>
+
+                <div class="w-full h-20 bg-blue-800 flex items-center justify-center rounded">
+                    100%
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>06. Bordes y sombras</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
+
+                <div class="border-2 border-blue-500 p-6">
+                    Borde
+                </div>
+
+                <div class="border-2 border-dashed border-cyan-600 p-6 rounded-lg">
+                    Discontinuo
+                </div>
+
+                <div class="bg-white shadow-lg p-6 rounded-xl">
+                    Sombra
+                </div>
+
+                <div class="bg-cyan-100 rounded-full p-6">
+                    Redondeado
+                </div>
+
+            </div>
+
+        </section>
+
+        <h2 id="distribucion" class="titulo-grupo">
+            Distribución y organización
+        </h2>
+
+        <section class="ejercicio">
+
+            <h3>07. Flexbox</h3>
+
+            <p>Distribución horizontal</p>
+
+            <div class="flex flex-wrap justify-between gap-4 bg-slate-100 p-5 rounded-lg">
+
+                <div class="caja">Elemento 1</div>
+                <div class="caja">Elemento 2</div>
+                <div class="caja">Elemento 3</div>
+
+            </div>
+
+            <p class="mt-5">Distribución vertical</p>
+
+            <div class="flex flex-col gap-3 bg-slate-100 p-5 rounded-lg">
+
+                <div class="caja">Elemento 1</div>
+                <div class="caja">Elemento 2</div>
+                <div class="caja">Elemento 3</div>
+
+            </div>
+
+            <p class="mt-5">Alineación centrada</p>
+
+            <div class="flex justify-center items-center h-40 bg-slate-200 rounded-lg">
+
+                <div class="caja">Elemento centrado</div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>08. CSS Grid</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+
+                <div class="caja">01</div>
+                <div class="caja">02</div>
+                <div class="caja">03</div>
+                <div class="caja">04</div>
+                <div class="caja">05</div>
+                <div class="caja">06</div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>09. Imágenes</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+                <div>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                         alt="Computadora de programación"
+                         class="w-full h-48 object-cover rounded-xl">
+
+                    <p class="text-center mt-3">Imagen adaptable</p>
+                </div>
+
+                <div>
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                         alt="Equipo de trabajo tecnológico"
+                         class="w-full h-48 object-cover rounded-xl grayscale hover:grayscale-0 transition">
+
+                    <p class="text-center mt-3">Filtro de imagen</p>
+                </div>
+
+                <div>
+                    <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600"
+                         alt="Equipo informático"
+                         class="w-48 h-48 object-cover rounded-full mx-auto">
+
+                    <p class="text-center mt-3">Imagen circular</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>10. Posicionamiento</h3>
+
+            <div class="relative h-64 bg-slate-200 rounded-xl">
+
+                <div class="absolute top-3 left-3 caja">
+                    Superior izquierda
+                </div>
+
+                <div class="absolute top-3 right-3 caja">
+                    Superior derecha
+                </div>
+
+                <div class="absolute bottom-3 left-3 caja">
+                    Inferior izquierda
+                </div>
+
+                <div class="absolute bottom-3 right-3 caja">
+                    Inferior derecha
+                </div>
+
+            </div>
+
+        </section>
+
+        <h2 id="componentes" class="titulo-grupo">
+            Componentes y diseño visual
+        </h2>
+
+        <section class="ejercicio">
+
+            <h3>11. Botones</h3>
+
+            <div class="flex flex-wrap gap-4">
+
+                <button type="button"
+                        class="bg-blue-600 hover:bg-blue-800 text-white px-6 py-3 rounded-lg cursor-pointer">
+                    Principal
+                </button>
+
+                <button type="button"
+                        class="bg-green-600 hover:bg-green-800 text-white px-6 py-3 rounded-lg cursor-pointer">
+                    Guardar
+                </button>
+
+                <button type="button"
+                        class="bg-red-600 hover:bg-red-800 text-white px-6 py-3 rounded-lg cursor-pointer">
+                    Eliminar
+                </button>
+
+                <button type="button"
+                        class="border-2 border-cyan-600 text-cyan-700 hover:bg-cyan-600 hover:text-white px-6 py-3 rounded-lg cursor-pointer">
+                    Secundario
+                </button>
+
+                <button type="button" disabled
+                        class="bg-slate-300 text-slate-500 px-6 py-3 rounded-lg cursor-not-allowed">
+                    Deshabilitado
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>12. Degradados</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-white text-center font-bold">
+
+                <div class="bg-linear-to-r from-blue-600 to-cyan-400 p-10 rounded-xl">
+                    Horizontal
+                </div>
+
+                <div class="bg-linear-to-b from-purple-600 to-pink-500 p-10 rounded-xl">
+                    Vertical
+                </div>
+
+                <div class="bg-linear-to-br from-slate-900 to-green-500 p-10 rounded-xl">
+                    Diagonal
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>13. Tarjetas</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <article class="border border-slate-200 rounded-xl overflow-hidden shadow-md">
+
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                         alt="Desarrollo web"
+                         class="w-full h-44 object-cover">
+
+                    <div class="p-5">
+
+                        <h4 class="text-xl font-bold mb-2">
+                            Desarrollo Web
+                        </h4>
+
+                        <p class="text-slate-600 mb-4">
+                            Construcción de páginas web modernas.
+                        </p>
+
+                        <a href="#proyecto" class="boton">
+                            Conoce más
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="border border-slate-200 rounded-xl overflow-hidden shadow-md">
+
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600"
+                         alt="Diseño digital"
+                         class="w-full h-44 object-cover">
+
+                    <div class="p-5">
+
+                        <h4 class="text-xl font-bold mb-2">
+                            Diseño Digital
+                        </h4>
+
+                        <p class="text-slate-600 mb-4">
+                            Creación de interfaces profesionales.
+                        </p>
+
+                        <a href="#proyecto" class="boton">
+                            Conoce más
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="border border-slate-200 rounded-xl overflow-hidden shadow-md">
+
+                    <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600"
+                         alt="Tecnología"
+                         class="w-full h-44 object-cover">
+
+                    <div class="p-5">
+
+                        <h4 class="text-xl font-bold mb-2">
+                            Tecnología
+                        </h4>
+
+                        <p class="text-slate-600 mb-4">
+                            Soluciones informáticas innovadoras.
+                        </p>
+
+                        <a href="#proyecto" class="boton">
+                            Conoce más
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>14. Formularios</h3>
+
+            <form class="max-w-xl mx-auto space-y-4">
+
+                <div>
+                    <label for="nombre" class="block font-semibold mb-2">
+                        Nombres y apellidos
+                    </label>
+
+                    <input type="text" id="nombre"
+                           placeholder="Ingrese sus nombres"
+                           class="campo" required>
+                </div>
+
+                <div>
+                    <label for="correo" class="block font-semibold mb-2">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email" id="correo"
+                           placeholder="correo@ejemplo.com"
+                           class="campo" required>
+                </div>
+
+                <div>
+                    <label for="especialidad" class="block font-semibold mb-2">
+                        Especialidad
+                    </label>
+
+                    <select id="especialidad" class="campo" required>
+
+                        <option value="">Seleccione una opción</option>
+                        <option>Desarrollo Web</option>
+                        <option>Programación</option>
+                        <option>Base de Datos</option>
+                        <option>Diseño Digital</option>
+
+                    </select>
+                </div>
+
+                <div>
+                    <label for="mensaje" class="block font-semibold mb-2">
+                        Mensaje
+                    </label>
+
+                    <textarea id="mensaje" rows="4"
+                              placeholder="Escriba su mensaje"
+                              class="campo"></textarea>
+                </div>
+
+                <label class="flex items-center gap-3">
+
+                    <input type="checkbox"
+                           class="w-4 h-4 accent-cyan-700" required>
+
+                    Acepto los términos de la práctica.
+
+                </label>
+
+                <div class="flex flex-wrap gap-3">
+
+                    <button type="submit" class="boton">
+                        Validar formulario
+                    </button>
+
+                    <button type="reset"
+                            class="bg-slate-200 px-6 py-3 rounded-lg hover:bg-slate-300 cursor-pointer">
+                        Limpiar
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>15. Diseño responsive</h3>
+
+            <p>
+                Cambia el tamaño de la ventana para observar
+                cómo se reorganizan los elementos.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                <div class="caja">Columna 1</div>
+                <div class="caja">Columna 2</div>
+                <div class="caja">Columna 3</div>
+                <div class="caja">Columna 4</div>
+
+            </div>
+
+            <div class="mt-5 bg-slate-100 p-4 rounded-lg text-center font-bold">
+
+                <span class="sm:hidden">Pantalla móvil</span>
+
+                <span class="hidden sm:inline lg:hidden">
+                    Pantalla mediana
+                </span>
+
+                <span class="hidden lg:inline">
+                    Pantalla grande
+                </span>
+
+            </div>
+
+        </section>
+
+        <h2 class="titulo-grupo">
+            Efectos visuales y animaciones
+        </h2>
+
+        <section class="ejercicio">
+
+            <h3>16. Transformaciones</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 py-5 text-center text-white">
+
+                <div class="bg-blue-600 p-6 rounded-lg hover:scale-110 transition-transform cursor-pointer">
+                    Escala
+                </div>
+
+                <div class="bg-cyan-600 p-6 rounded-lg hover:rotate-12 transition-transform cursor-pointer">
+                    Rotación
+                </div>
+
+                <div class="bg-purple-600 p-6 rounded-lg hover:-translate-y-3 transition-transform cursor-pointer">
+                    Movimiento
+                </div>
+
+                <div class="bg-green-600 p-6 rounded-lg hover:skew-x-6 transition-transform cursor-pointer">
+                    Inclinación
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>17. Transiciones</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-white text-center">
+
+                <div class="bg-blue-600 hover:bg-red-600 transition-colors duration-300 p-8 rounded-xl">
+                    300 milisegundos
+                </div>
+
+                <div class="bg-blue-600 hover:bg-green-600 transition-colors duration-700 p-8 rounded-xl">
+                    700 milisegundos
+                </div>
+
+                <div class="bg-blue-600 hover:bg-purple-600 transition-colors duration-1000 p-8 rounded-xl">
+                    1000 milisegundos
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>18. Animaciones</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center py-8">
+
+                <div>
+
+                    <div class="w-12 h-12 border-4 border-slate-200 border-t-cyan-600 rounded-full animate-spin mx-auto"></div>
+
+                    <p class="mt-5">Spin</p>
+
+                </div>
+
+                <div>
+
+                    <div class="w-12 h-12 bg-blue-600 rounded-full animate-bounce mx-auto"></div>
+
+                    <p class="mt-5">Bounce</p>
+
+                </div>
+
+                <div>
+
+                    <div class="w-12 h-12 bg-green-600 rounded-lg animate-pulse mx-auto"></div>
+
+                    <p class="mt-5">Pulse</p>
+
+                </div>
+
+                <div>
+
+                    <div class="relative w-12 h-12 mx-auto">
+
+                        <div class="absolute inset-0 bg-purple-400 rounded-full animate-ping"></div>
+
+                        <div class="relative w-12 h-12 bg-purple-600 rounded-full"></div>
+
+                    </div>
+
+                    <p class="mt-5">Ping</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="ejercicio">
+
+            <h3>19. Modo oscuro</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+                <div class="bg-slate-100 text-slate-900 p-8 rounded-xl border border-slate-200">
+
+                    <h4 class="text-xl font-bold mb-3">
+                        Modo claro
+                    </h4>
+
+                    <p>
+                        Interfaz con colores claros y texto oscuro.
+                    </p>
+
+                </div>
+
+                <div class="bg-slate-900 text-white p-8 rounded-xl">
+
+                    <h4 class="text-xl font-bold mb-3">
+                        Modo oscuro
+                    </h4>
+
+                    <p class="text-slate-300">
+                        Interfaz con colores oscuros y texto claro.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="mt-5 bg-slate-100 text-slate-900 dark:bg-slate-900 dark:text-white p-6 rounded-xl">
+
+                <h4 class="font-bold text-xl mb-2">
+                    Modo automático
+                </h4>
+
+                <p>
+                    Este componente cambia según el tema
+                    configurado en tu sistema operativo.
+                </p>
+
+            </div>
+
+        </section>
+
+        <h2 id="proyecto" class="titulo-grupo">
+            Proyecto integrador
+        </h2>
+
+        <section class="ejercicio">
+
+            <h3>20. Proyecto final - Catálogo tecnológico</h3>
+
+            <div class="bg-slate-900 text-white p-10 rounded-xl text-center mb-8">
+
+                <h4 class="text-4xl font-bold mb-4">
+                    Tech<span class="text-cyan-400">Store</span>
+                </h4>
+
+                <p class="text-slate-300">
+                    Equipos tecnológicos para estudiantes y profesionales.
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <article class="producto">
+
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+                         alt="Laptop">
+
+                    <div class="p-5">
+
+                        <h4>Laptop profesional</h4>
+
+                        <p>Procesador Core i5, RAM 16 GB y SSD 512 GB.</p>
+
+                        <strong>S/ 2,499.00</strong>
+
+                        <a href="#contacto-final" class="boton w-full text-center">
+                            Consultar
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600"
+                         alt="Monitor">
+
+                    <div class="p-5">
+
+                        <h4>Monitor Full HD</h4>
+
+                        <p>Pantalla de 24 pulgadas y resolución 1080p.</p>
+
+                        <strong>S/ 599.00</strong>
+
+                        <a href="#contacto-final" class="boton w-full text-center">
+                            Consultar
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600"
+                         alt="Teclado">
+
+                    <div class="p-5">
+
+                        <h4>Teclado mecánico</h4>
+
+                        <p>Iluminación RGB y conexión mediante USB.</p>
+
+                        <strong>S/ 189.00</strong>
+
+                        <a href="#contacto-final" class="boton w-full text-center">
+                            Consultar
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=600"
+                         alt="Mouse">
+
+                    <div class="p-5">
+
+                        <h4>Mouse inalámbrico</h4>
+
+                        <p>Diseño ergonómico y conexión inalámbrica.</p>
+
+                        <strong>S/ 89.00</strong>
+
+                        <a href="#contacto-final" class="boton w-full text-center">
+                            Consultar
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                         alt="Audífonos">
+
+                    <div class="p-5">
+
+                        <h4>Audífonos Bluetooth</h4>
+
+                        <p>Sonido estéreo y batería recargable.</p>
+
+                        <strong>S/ 159.00</strong>
+
+                        <a href="#contacto-final" class="boton w-full text-center">
+                            Consultar
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                         alt="Teléfono inteligente">
+
+                    <div class="p-5">
+
+                        <h4>Smartphone</h4>
+
+                        <p>Almacenamiento de 128 GB y pantalla táctil.</p>
+
+                        <strong>S/ 899.00</strong>
+
+                        <a href="#contacto-final" class="boton w-full text-center">
+                            Consultar
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div id="contacto-final" class="mt-8 bg-cyan-50 p-8 rounded-xl text-center">
+
+                <h4 class="text-2xl font-bold mb-3">
+                    Información del catálogo
+                </h4>
+
+                <p class="text-slate-600 mb-5">
+                    Proyecto académico desarrollado con HTML,
+                    CSS y Tailwind CSS.
+                </p>
+
+                <a href="#inicio" class="boton">
+                    Volver al inicio
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white text-center py-8 px-5">
+
+        <h2 class="text-xl font-bold mb-3">
+            Laboratorio de Desarrollo Web
+        </h2>
+
+        <p class="text-slate-300">
+            Arquitectura de Plataformas y Servicios de TI
+        </p>
+
+        <p class="text-slate-400 mt-3">
+            Desarrollado por Yonatan | 2026
+        </p>
+
+    </footer>
+
+</body>
+</html>
